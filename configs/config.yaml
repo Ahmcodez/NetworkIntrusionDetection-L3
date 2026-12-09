@@ -15,3 +15,16 @@ paths:
   baselines: saved_models/baselines
   manifest: saved_models/weights_manifest.json
   experiments: experiments
+proposed:
+  width: 128
+  blocks: 3
+  se_ratio: 4
+  dropout: 0.3
+  focal_gamma: 2.0
+  cb_beta: 0.999
+  max_epochs: 40
+  patience: 8
+  batch_size: 256
+  learning_rate: 0.001
+  proposed_dir: saved_models/proposed
+  ablation_dir: saved_models/ablations

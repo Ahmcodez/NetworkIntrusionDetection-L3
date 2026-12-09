@@ -1,0 +1,35 @@
+{
+  "B_no_SE": {
+    "model": "B_no_SE",
+    "filename": "ablations/B_no_SE.keras",
+    "framework": "TensorFlow 2.22.0",
+    "params": 126853,
+    "size_mb": 1.645,
+    "best_val_epoch": 23,
+    "epochs_run": 31,
+    "best_val_macro_f1": 0.93339,
+    "train_minutes": 1.55
+  },
+  "C_no_residual": {
+    "model": "C_no_residual",
+    "filename": "ablations/C_no_residual.keras",
+    "framework": "TensorFlow 2.22.0",
+    "params": 151909,
+    "size_mb": 1.978,
+    "best_val_epoch": 12,
+    "epochs_run": 20,
+    "best_val_macro_f1": 0.85435,
+    "train_minutes": 1.15
+  },
+  "D_no_focal_loss": {
+    "model": "D_no_focal_loss",
+    "filename": "ablations/D_no_focal_loss.keras",
+    "framework": "TensorFlow 2.22.0",
+    "params": 151909,
+    "size_mb": 1.985,
+    "best_val_epoch": 12,
+    "epochs_run": 20,
+    "best_val_macro_f1": 0.96099,
+    "train_minutes": 1.3
+  }
+}

@@ -1,0 +1,6 @@
+test_row,true_class,attack_name,predicted,confidence,in_train_names,service,flag,src_bytes,count,serror_rate,logged_in,same_srv_rate,dst_host_srv_count
+6853,U2R,ps,Normal,1.0,False,ftp,SF,146,1,0.0,1,1.0,1
+21610,R2L,xsnoop,Normal,1.0,False,telnet,SF,261,1,0.0,1,1.0,19
+7178,DoS,processtable,Normal,1.0,False,telnet,SF,0,2,0.0,0,0.5,202
+21189,Probe,mscan,Normal,1.0,False,pop_3,RSTO,0,1,0.0,1,1.0,61
+476,Normal,normal,Probe,1.0,True,private,RSTR,0,143,0.0,0,0.01,2

@@ -46,5 +46,16 @@
     "best_val_loss": 0.00422,
     "best_val_accuracy": 0.99869,
     "train_minutes": 11.96
+  },
+  "proposed": {
+    "model": "proposed",
+    "filename": "proposed/best_model.keras",
+    "framework": "TensorFlow 2.22.0",
+    "params": 151909,
+    "size_mb": 1.985,
+    "best_val_epoch": 31,
+    "epochs_run": 39,
+    "best_val_macro_f1": 0.94238,
+    "train_minutes": 2.4
   }
 }

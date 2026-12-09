@@ -14,3 +14,12 @@
 
 The data pipeline downloads NSL-KDD into data/ if it is missing.
 Retraining or rerunning metrics overwrites saved files; latency depends on the machine.
+
+## Lab 4 (proposed model, ablation, inference)
+    python -m src.train_proposed      # train SE-ResMLP-IDS (about 3 min on 2 CPU cores)
+    python -m src.ablation_study      # 3 extra variants + delta plot (about 8 min)
+    python -m src.compare             # master comparison table, ROC/PR, 5 failure cases
+    python -m src.seed_check          # supplementary: other seeds (about 12 min)
+    python src/inference.py           # standalone demo: saved weights only, prints prediction + SHAP
+    python src/inference.py my_rows.csv   # your own raw rows (41 NSL-KDD columns)
+inference.py never reads the dataset or trains; it needs saved_models/ and samples/ only.
