@@ -1,0 +1,50 @@
+{
+  "dnn": {
+    "model": "dnn",
+    "filename": "baseline_1_best.keras",
+    "framework": "TensorFlow 2.22.0",
+    "params": 26117,
+    "size_mb": 0.348,
+    "best_val_epoch": 26,
+    "epochs_run": 30,
+    "best_val_loss": 0.00477,
+    "best_val_accuracy": 0.99897,
+    "train_minutes": 0.82
+  },
+  "lstm": {
+    "model": "lstm",
+    "filename": "baseline_2_best.keras",
+    "framework": "TensorFlow 2.22.0",
+    "params": 19141,
+    "size_mb": 0.263,
+    "best_val_epoch": 24,
+    "epochs_run": 29,
+    "best_val_loss": 0.04527,
+    "best_val_accuracy": 0.98738,
+    "train_minutes": 18.19
+  },
+  "cnn_bilstm": {
+    "model": "cnn_bilstm",
+    "filename": "baseline_3_best.keras",
+    "framework": "TensorFlow 2.22.0",
+    "params": 33413,
+    "size_mb": 0.46,
+    "best_val_epoch": 22,
+    "epochs_run": 27,
+    "best_val_loss": 0.00675,
+    "best_val_accuracy": 0.99798,
+    "train_minutes": 6.64
+  },
+  "resnet1d": {
+    "model": "resnet1d",
+    "filename": "baseline_4_best.keras",
+    "framework": "TensorFlow 2.22.0",
+    "params": 147813,
+    "size_mb": 1.874,
+    "best_val_epoch": 25,
+    "epochs_run": 30,
+    "best_val_loss": 0.00422,
+    "best_val_accuracy": 0.99869,
+    "train_minutes": 11.96
+  }
+}

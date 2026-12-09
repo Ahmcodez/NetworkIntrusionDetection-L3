@@ -1,0 +1,17 @@
+seed: 42
+data:
+  train_file: data/KDDTrain+.txt
+  test_file: data/KDDTest+.txt
+  url_base: https://raw.githubusercontent.com/defcom17/NSL_KDD/master/
+  val_ratio: 0.20          # stratified part of KDDTrain+
+split_classes: [Normal, DoS, Probe, R2L, U2R]
+train:
+  batch_size: 256
+  max_epochs: 30
+  patience: 5
+  learning_rate: 0.001
+paths:
+  preprocessors: saved_models/preprocessors
+  baselines: saved_models/baselines
+  manifest: saved_models/weights_manifest.json
+  experiments: experiments

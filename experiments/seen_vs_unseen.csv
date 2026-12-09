@@ -1,0 +1,5 @@
+model,seen_attack_rows,seen_detection,unseen_attack_rows,unseen_detection
+dnn,9083,0.7963,3750,0.2965
+lstm,9083,0.7845,3750,0.4491
+cnn_bilstm,9083,0.8386,3750,0.3813
+resnet1d,9083,0.8296,3750,0.3925
